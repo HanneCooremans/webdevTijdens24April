@@ -1,0 +1,20 @@
+<Solution>
+  <Folder Name="/Api/">
+    <Project Path="PeopleManager.Api/PeopleManager.Api.csproj" Id="b6b70df6-3e95-4f46-80b5-863fbff9461e" />
+    <Project Path="PeopleManager.Sdk/PeopleManager.Sdk.csproj" Id="1057ebeb-0ab0-4a16-8dab-5594b7cd98ce" />
+  </Folder>
+  <Folder Name="/Database/">
+    <Project Path="PeopleManager.Model/PeopleManager.Model.csproj" Id="0813a8e2-e468-47a1-a04d-b47e9a7e16d2" />
+    <Project Path="PeopleManager.Repository/PeopleManager.Repository.csproj" Id="27ffc4f3-9835-4e6b-a363-474c8e6e1d7a" />
+  </Folder>
+  <Folder Name="/Services/">
+    <Project Path="PeopleManager.Dto/PeopleManager.Dto.csproj" Id="6518a247-ddbb-4644-9923-1c53ad9e22b9" />
+    <Project Path="PeopleManager.Services/PeopleManager.Services.csproj" Id="b8c02751-38a1-4d79-b25a-8df79d405c96" />
+  </Folder>
+  <Folder Name="/UI/">
+    <Project Path="PeopleManager.Ui.Mvc/PeopleManager.Ui.Mvc.csproj" />
+  </Folder>
+  <Folder Name="/Vives/">
+    <Project Path="Vives.Services.Model/Vives.Services.Model.csproj" Id="40e79af7-7f69-414b-889e-bd720b90455e" />
+  </Folder>
+</Solution>
